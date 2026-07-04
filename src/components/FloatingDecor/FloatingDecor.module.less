@@ -1,0 +1,27 @@
+.floatingDecor {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
+	z-index: 1;
+}
+
+.particle {
+	position: absolute;
+	bottom: -5vmin;
+	opacity: 0;
+}
+
+.bubble {
+	animation: bubbleRise linear infinite;
+}
+
+.leaf {
+	animation: leafDrift linear infinite;
+}
+
+.star {
+	animation: starTwinkle ease-in-out infinite;
+	bottom: auto;
+	top: 10%;
+}

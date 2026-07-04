@@ -1,0 +1,32 @@
+.playButtonWrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+}
+
+.pulseRing {
+	position: absolute;
+	width: 44vmin;
+	height: 18vmin;
+	border-radius: 9vmin;
+	border: 0.4vmin solid var(--safari-gold);
+	animation: pulseGlow 2s ease-in-out infinite;
+	pointer-events: none;
+}
+
+.playButton {
+	min-width: 40vmin;
+	min-height: 15vmin;
+	font-size: 3.5rem;
+	font-weight: 800;
+	background: linear-gradient(135deg, var(--safari-orange) 0%, var(--safari-gold) 100%) !important;
+	color: #1a1a2e !important;
+	border-radius: 9vmin !important;
+	letter-spacing: 0.2vmin;
+}
+
+.playIcon {
+	margin-right: 1.5vmin;
+	font-size: 0.85em;
+}

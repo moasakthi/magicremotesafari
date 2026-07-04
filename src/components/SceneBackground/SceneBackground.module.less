@@ -1,0 +1,83 @@
+.sceneBackground {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+}
+
+.content {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.gradientOrb1,
+.gradientOrb2 {
+	position: absolute;
+	border-radius: 50%;
+	filter: blur(8vmin);
+	opacity: 0.5;
+	z-index: 1;
+	pointer-events: none;
+}
+
+.gradientOrb1 {
+	width: 50vmin;
+	height: 50vmin;
+	top: -10vmin;
+	right: -10vmin;
+	animation: floatY 6s ease-in-out infinite;
+}
+
+.gradientOrb2 {
+	width: 40vmin;
+	height: 40vmin;
+	bottom: -5vmin;
+	left: -5vmin;
+	animation: floatY 8s ease-in-out infinite reverse;
+}
+
+.themeHome {
+	background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+}
+.themeHome .gradientOrb1 { background: #ff9f1c; }
+.themeHome .gradientOrb2 { background: #4ecdc4; }
+
+.themeJungle {
+	background: linear-gradient(160deg, #081c15 0%, #1b4332 40%, #2d6a4f 100%);
+}
+.themeJungle .gradientOrb1 { background: #52b788; }
+.themeJungle .gradientOrb2 { background: #95d5b2; }
+
+.themeOcean {
+	background: linear-gradient(160deg, #03045e 0%, #0077b6 50%, #00b4d8 100%);
+}
+.themeOcean .gradientOrb1 { background: #48cae4; }
+.themeOcean .gradientOrb2 { background: #90e0ef; }
+
+.themeSpace {
+	background: linear-gradient(160deg, #10002b 0%, #240046 50%, #3c096c 100%);
+}
+.themeSpace .gradientOrb1 { background: #7b2cbf; }
+.themeSpace .gradientOrb2 { background: #c77dff; }
+
+.themePreschool {
+	background: linear-gradient(160deg, #4a1942 0%, #7b2d5b 50%, #c9184a 100%);
+}
+.themePreschool .gradientOrb1 { background: #ff6b9d; }
+.themePreschool .gradientOrb2 { background: #ffd166; }
+
+.themeElementary {
+	background: linear-gradient(160deg, #0d3b4e 0%, #1a6b7a 50%, #4ecdc4 100%);
+}
+.themeElementary .gradientOrb1 { background: #4ecdc4; }
+.themeElementary .gradientOrb2 { background: #ffd166; }
+
+.themeAdvanced {
+	background: linear-gradient(160deg, #240046 0%, #5a189a 50%, #a78bfa 100%);
+}
+.themeAdvanced .gradientOrb1 { background: #a78bfa; }
+.themeAdvanced .gradientOrb2 { background: #ffd166; }

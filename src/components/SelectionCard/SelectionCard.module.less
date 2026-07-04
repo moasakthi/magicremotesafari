@@ -1,0 +1,59 @@
+.selectionCard {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-width: 28vmin;
+	min-height: 20vmin;
+	margin: 1.5vmin;
+	text-align: center;
+	position: relative;
+	overflow: hidden;
+	border-radius: 3vmin !important;
+	background: var(--safari-glass) !important;
+	border: 0.25vmin solid var(--safari-glass-border) !important;
+	backdrop-filter: blur(1vmin);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.selectionCard:focus {
+	transform: scale(1.06);
+	box-shadow: var(--safari-glow);
+}
+
+.emoji {
+	font-size: 6vmin;
+	margin-bottom: 1.5vmin;
+	filter: drop-shadow(0 0.3vmin 0.6vmin rgba(0, 0, 0, 0.3));
+	animation: floatY 3s ease-in-out infinite;
+}
+
+.cardTitle {
+	font-size: 2.4vmin !important;
+	color: #fff;
+}
+
+.subtitle {
+	margin-top: 0.8vmin;
+	font-size: 1.6vmin;
+	opacity: 0.85;
+	color: rgba(255, 255, 255, 0.9);
+}
+
+.cardGlow {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 0.5vmin;
+	background: var(--card-accent, var(--safari-gold));
+	border-radius: 0 0 3vmin 3vmin;
+}
+
+.themeJungle { --card-accent: #52b788; }
+.themeOcean { --card-accent: #00b4d8; }
+.themeSpace { --card-accent: #c77dff; }
+.themePreschool { --card-accent: #ff6b9d; }
+.themeElementary { --card-accent: #4ecdc4; }
+.themeAdvanced { --card-accent: #a78bfa; }
+.themeDefault { --card-accent: var(--safari-gold); }

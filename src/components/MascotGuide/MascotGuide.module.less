@@ -1,0 +1,51 @@
+.mascotGuide {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5vmin;
+}
+
+.mascot {
+	line-height: 1;
+	filter: drop-shadow(0 0.5vmin 1vmin rgba(0, 0, 0, 0.4));
+}
+
+.small { font-size: 6vmin; }
+.medium { font-size: 10vmin; }
+.large { font-size: 16vmin; }
+
+.danceBounce { animation: danceBounce 1.2s ease-in-out infinite; }
+.danceWave { animation: danceWave 1.4s ease-in-out infinite; }
+.danceFloat { animation: danceFloat 2s ease-in-out infinite; }
+
+.speechBubble {
+	position: relative;
+	background: var(--safari-glass);
+	backdrop-filter: blur(1vmin);
+	border: 0.2vmin solid var(--safari-glass-border);
+	border-radius: 2vmin;
+	padding: 2vmin 3vmin;
+	max-width: 70vmin;
+	text-align: center;
+	box-shadow: var(--safari-shadow);
+
+	p {
+		margin: 0;
+		font-size: 2.2vmin;
+		line-height: 1.4;
+		color: #fff;
+		font-weight: 600;
+	}
+}
+
+.bubbleTail {
+	position: absolute;
+	bottom: -1.2vmin;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 0;
+	height: 0;
+	border-left: 1.2vmin solid transparent;
+	border-right: 1.2vmin solid transparent;
+	border-top: 1.5vmin solid var(--safari-glass-border);
+}
